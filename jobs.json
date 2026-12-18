@@ -1,0 +1,26 @@
+{
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T21:30:06Z",
+  "last_status": "ok"
+ },
+ "now": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "profile": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "6h",
+  "kind": "script",
+  "last_end": "2026-12-18T21:30:06Z",
+  "last_start": "2026-12-18T21:29:51Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50392269550",
+  "waiting": {}
+ }
+}
