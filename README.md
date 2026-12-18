@@ -2,9 +2,26 @@
 
 > ⚡ **A GitHub profile README that keeps itself up to date**, free on GitHub Actions with [Pivotal](https://github.com/0xctx/pivotal): your latest work, stars, activity, and a weekly AI-drafted "now" line you approve. Below is its owner's profile; make yours in 2 minutes at the bottom.
 
-### 👋 Hi there
+### 👋 Hi, I'm 0xctx
 
-⏳ This profile fills itself in on its first run: **Actions** > **pivotal** > **Run workflow**, type `profile` in **Job to run now**.
+#### 🔨 Latest work
+
+| Repository | What it is | ⭐ |
+|---|---|---|
+| [**pivotal-starter**](https://github.com/0xctx/pivotal-starter) | Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites · Python | 0 |
+| [**pivotal-profile**](https://github.com/0xctx/pivotal-profile) | Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve · Python | 0 |
+| [**pivotal-social**](https://github.com/0xctx/pivotal-social) | An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time · Python | 0 |
+| [**pivotal-kb**](https://github.com/0xctx/pivotal-kb) | A YouTube channel becomes a searchable site with chat, updated on its own · Python | 0 |
+| [**awesome-pivotal**](https://github.com/0xctx/awesome-pivotal) | Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal · Python | 0 |
+| [**pivotal-tracker**](https://github.com/0xctx/pivotal-tracker) | The AI x onchain pulse: free models, the coding-agent star race, stablecoins, TVL and fees, charted from git · Python | 0 |
+
+#### 📈 The last 14 days
+
+`▁▁▁▁▁▁▁▁▁▁▁▁▁▁` **0** public events
+
+**⭐ 3** stars across **11** repositories · Python · TypeScript
+
+<sub>⚡ Updated 2026-12-18 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions.</sub>
 
 <details open><summary>🛠️ <b>Make a profile like this in 2 minutes</b></summary>
 
