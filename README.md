@@ -17,7 +17,7 @@
 
 #### 📈 The last 14 days
 
-`▁▁▁▁▁▁▁▁▁▁▁▁██` **2** public events
+`▁▁▁▁▁▁▁▁▁▁▁▁█▅` **3** public events
 
 **⭐ 4** stars across **16** repositories · Python · JavaScript · TypeScript
 
