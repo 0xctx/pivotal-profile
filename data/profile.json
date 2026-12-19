@@ -14,36 +14,37 @@
   0,
   0,
   0,
-  0
+  1
  ],
  "issues": 0,
  "languages": [
   "Python",
+  "JavaScript",
   "TypeScript"
  ],
  "latest": [
   {
-   "about": "Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites",
+   "about": "A private second brain: capture in an issue, an agent files it in a Markdown wiki, TODAY.md says what is due",
    "language": "Python",
-   "name": "pivotal-starter",
+   "name": "pivotal-brain",
+   "stars": 0
+  },
+  {
+   "about": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
+   "language": "JavaScript",
+   "name": "pivotal-arcade",
+   "stars": 0
+  },
+  {
+   "about": "An idea in an issue becomes a PRD, a plan another maker's model approves, tickets built side by side, and one PR",
+   "language": "Python",
+   "name": "pivotal-piv",
    "stars": 0
   },
   {
    "about": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
    "language": "Python",
    "name": "pivotal-profile",
-   "stars": 0
-  },
-  {
-   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
-   "language": "Python",
-   "name": "pivotal-social",
-   "stars": 0
-  },
-  {
-   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
-   "language": "Python",
-   "name": "pivotal-kb",
    "stars": 0
   },
   {
@@ -63,6 +64,6 @@
  "name": "0xctx",
  "pull_requests": 0,
  "pushes": 0,
- "repos": 11,
- "stars": 3
+ "repos": 16,
+ "stars": 4
 }
