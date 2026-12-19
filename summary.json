@@ -1,14 +1,14 @@
 {
  "jobs": {
   "now": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "agent",
+   "last_end": "2026-12-19T01:25:04Z",
+   "last_start": "2026-12-19T01:19:55Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "waiting": {}
   },
   "profile": {
    "every": "6h",
@@ -42,8 +42,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-19T01:19:55Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "now",
+   "leg": "now-1",
+   "merged": null,
+   "model": "writer",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "50424448067",
+   "start": "2026-12-19T01:19:55Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-18T21:30:06Z"
+ "updated": "2026-12-19T01:25:04Z"
 }
