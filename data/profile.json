@@ -12,8 +12,8 @@
   0,
   0,
   0,
-  9,
-  2,
+  10,
+  3,
   0
  ],
  "issues": 0,
@@ -30,18 +30,6 @@
    "stars": 0
   },
   {
-   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
-   "language": "Python",
-   "name": "pivotal-kb",
-   "stars": 0
-  },
-  {
-   "about": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
-   "language": "Python",
-   "name": "awesome-pivotal",
-   "stars": 0
-  },
-  {
    "about": "The AI x onchain pulse: free models, the coding-agent star race, stablecoins, TVL and fees, charted from git",
    "language": "Python",
    "name": "pivotal-tracker",
@@ -54,16 +42,28 @@
    "stars": 0
   },
   {
-   "about": "Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites",
+   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
    "language": "Python",
-   "name": "pivotal-starter",
+   "name": "pivotal-kb",
+   "stars": 0
+  },
+  {
+   "about": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
+   "language": "Python",
+   "name": "pivotal-profile",
+   "stars": 0
+  },
+  {
+   "about": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
+   "language": "Python",
+   "name": "awesome-pivotal",
    "stars": 0
   }
  ],
  "login": "0xctx",
  "name": "0xctx",
  "pull_requests": 0,
- "pushes": 1,
+ "pushes": 2,
  "repos": 16,
  "stars": 4
 }
