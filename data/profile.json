@@ -12,8 +12,8 @@
   0,
   0,
   0,
-  8,
-  1,
+  9,
+  2,
   0
  ],
  "issues": 0,
@@ -30,15 +30,15 @@
    "stars": 0
   },
   {
-   "about": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
-   "language": "JavaScript",
-   "name": "pivotal-arcade",
+   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
+   "language": "Python",
+   "name": "pivotal-kb",
    "stars": 0
   },
   {
-   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
+   "about": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
    "language": "Python",
-   "name": "pivotal-social",
+   "name": "awesome-pivotal",
    "stars": 0
   },
   {
@@ -48,22 +48,22 @@
    "stars": 0
   },
   {
-   "about": "Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites",
+   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
    "language": "Python",
-   "name": "pivotal-starter",
+   "name": "pivotal-social",
    "stars": 0
   },
   {
-   "about": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
+   "about": "Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites",
    "language": "Python",
-   "name": "pivotal-profile",
+   "name": "pivotal-starter",
    "stars": 0
   }
  ],
  "login": "0xctx",
  "name": "0xctx",
  "pull_requests": 0,
- "pushes": 0,
+ "pushes": 1,
  "repos": 16,
  "stars": 4
 }
