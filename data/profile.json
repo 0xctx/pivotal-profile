@@ -30,15 +30,15 @@
    "stars": 0
   },
   {
-   "about": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
-   "language": "JavaScript",
-   "name": "pivotal-arcade",
-   "stars": 0
-  },
-  {
    "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
    "language": "Python",
    "name": "pivotal-kb",
+   "stars": 0
+  },
+  {
+   "about": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
+   "language": "Python",
+   "name": "awesome-pivotal",
    "stars": 0
   },
   {
