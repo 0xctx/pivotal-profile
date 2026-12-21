@@ -187,5 +187,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "profile-1",
+"job": "profile",
+"status": "ok",
+"start": "2026-12-21T18:59:25Z",
+"end": "2026-12-21T18:59:30Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "50875226718",
+"reason": "",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
