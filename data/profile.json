@@ -30,9 +30,9 @@
    "stars": 0
   },
   {
-   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
+   "about": "An idea in an issue becomes a PRD, a plan another maker's model approves, tickets built side by side, and one PR",
    "language": "Python",
-   "name": "pivotal-kb",
+   "name": "pivotal-piv",
    "stars": 0
   },
   {
@@ -48,15 +48,15 @@
    "stars": 0
   },
   {
-   "about": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
+   "about": "Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites",
    "language": "Python",
-   "name": "pivotal-profile",
+   "name": "pivotal-starter",
    "stars": 0
   },
   {
-   "about": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
+   "about": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
    "language": "Python",
-   "name": "awesome-pivotal",
+   "name": "pivotal-profile",
    "stars": 0
   }
  ],
