@@ -30,9 +30,9 @@
    "stars": 0
   },
   {
-   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
+   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
    "language": "Python",
-   "name": "pivotal-social",
+   "name": "pivotal-kb",
    "stars": 0
   },
   {
@@ -42,21 +42,21 @@
    "stars": 0
   },
   {
-   "about": "A YouTube channel becomes a searchable site with chat, updated on its own",
+   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
    "language": "Python",
-   "name": "pivotal-kb",
+   "name": "pivotal-social",
+   "stars": 0
+  },
+  {
+   "about": "Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites",
+   "language": "Python",
+   "name": "pivotal-starter",
    "stars": 0
   },
   {
    "about": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
    "language": "Python",
    "name": "pivotal-profile",
-   "stars": 0
-  },
-  {
-   "about": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
-   "language": "JavaScript",
-   "name": "pivotal-arcade",
    "stars": 0
   }
  ],
