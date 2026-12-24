@@ -9,19 +9,19 @@
 | Repository | What it is | ⭐ |
 |---|---|---|
 | [**pivotal-brain**](https://github.com/0xctx/pivotal-brain) | A private second brain: capture in an issue, an agent files it in a Markdown wiki, TODAY.md says what is due · Python | 0 |
-| [**pivotal-arcade**](https://github.com/0xctx/pivotal-arcade) | Ask for a game in an issue. An AI builds it. It goes live with your name on it. · JavaScript | 0 |
-| [**pivotal-kb**](https://github.com/0xctx/pivotal-kb) | A YouTube channel becomes a searchable site with chat, updated on its own · Python | 0 |
-| [**awesome-pivotal**](https://github.com/0xctx/awesome-pivotal) | Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal · Python | 0 |
 | [**pivotal-social**](https://github.com/0xctx/pivotal-social) | An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time · Python | 0 |
 | [**pivotal-tracker**](https://github.com/0xctx/pivotal-tracker) | The AI x onchain pulse: free models, the coding-agent star race, stablecoins, TVL and fees, charted from git · Python | 0 |
+| [**pivotal-kb**](https://github.com/0xctx/pivotal-kb) | A YouTube channel becomes a searchable site with chat, updated on its own · Python | 0 |
+| [**pivotal-profile**](https://github.com/0xctx/pivotal-profile) | Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve · Python | 0 |
+| [**pivotal-arcade**](https://github.com/0xctx/pivotal-arcade) | Ask for a game in an issue. An AI builds it. It goes live with your name on it. · JavaScript | 0 |
 
 #### 📈 The last 14 days
 
-`▁▁▁▁▁▁▁▁█▃▁▁▁▁` **16** public events: 2 pushes
+`▁▁▁▁▁▁▁█▃▁▁▁▁▁` **16** public events: 2 pushes
 
 **⭐ 4** stars across **16** repositories · Python · JavaScript · TypeScript
 
-<sub>⚡ Updated 2026-12-23 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions.</sub>
+<sub>⚡ Updated 2026-12-24 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions.</sub>
 
 <details open><summary>🛠️ <b>Make a profile like this in 2 minutes</b></summary>
 
