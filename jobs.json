@@ -22,13 +22,13 @@
   "defers": 0,
   "every": "6h",
   "kind": "script",
-  "last_end": "2026-12-25T03:10:12Z",
-  "last_start": "2026-12-25T03:09:55Z",
-  "last_status": "failed",
+  "last_end": "2026-12-25T10:37:37Z",
+  "last_start": "2026-12-25T10:37:18Z",
+  "last_status": "ok",
   "missing": [],
   "next_try": null,
-  "reason": "exit 1: ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 6",
-  "run": "51714746806",
+  "reason": "",
+  "run": "51771629892",
   "waiting": {}
  }
 }

@@ -13,11 +13,11 @@
   "profile": {
    "every": "6h",
    "kind": "script",
-   "last_end": "2026-12-25T03:10:12Z",
-   "last_start": "2026-12-25T03:09:55Z",
-   "last_status": "failed",
+   "last_end": "2026-12-25T10:37:37Z",
+   "last_start": "2026-12-25T10:37:18Z",
+   "last_status": "ok",
    "next_try": null,
-   "reason": "exit 1: ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 6",
+   "reason": "",
    "waiting": {}
   }
  },
@@ -441,8 +441,29 @@
    "status": "failed",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-25T10:37:23Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "profile",
+   "leg": "profile-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51771629892",
+   "start": "2026-12-25T10:37:18Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T03:10:12Z"
+ "updated": "2026-12-25T10:37:37Z"
 }
