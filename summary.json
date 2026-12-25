@@ -13,11 +13,11 @@
   "profile": {
    "every": "6h",
    "kind": "script",
-   "last_end": "2026-12-24T17:47:22Z",
-   "last_start": "2026-12-24T17:47:01Z",
-   "last_status": "ok",
+   "last_end": "2026-12-25T03:10:12Z",
+   "last_start": "2026-12-25T03:09:55Z",
+   "last_status": "failed",
    "next_try": null,
-   "reason": "",
+   "reason": "exit 1: ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 6",
    "waiting": {}
   }
  },
@@ -420,8 +420,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-25T03:09:59Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "profile",
+   "leg": "profile-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "exit 1: ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 6",
+   "review": null,
+   "rounds": null,
+   "run": "51714746806",
+   "start": "2026-12-25T03:09:55Z",
+   "status": "failed",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T17:47:22Z"
+ "updated": "2026-12-25T03:10:12Z"
 }
