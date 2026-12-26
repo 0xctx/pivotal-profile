@@ -7,14 +7,14 @@
  "now": {
   "every": "7d",
   "kind": "agent",
-  "last_end": "2026-12-19T01:25:04Z",
-  "last_start": "2026-12-19T01:19:55Z",
+  "last_end": "2026-12-26T03:03:51Z",
+  "last_start": "2026-12-26T03:03:30Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
   ],
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
-  "run": "50424448067",
+  "run": "51887737955",
   "waiting": {}
  },
  "profile": {
@@ -22,13 +22,13 @@
   "defers": 0,
   "every": "6h",
   "kind": "script",
-  "last_end": "2026-12-25T17:48:03Z",
-  "last_start": "2026-12-25T17:47:48Z",
+  "last_end": "2026-12-26T03:03:51Z",
+  "last_start": "2026-12-26T03:03:28Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "51824293464",
+  "run": "51887737955",
   "waiting": {}
  }
 }
