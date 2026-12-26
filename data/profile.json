@@ -6,9 +6,9 @@
   0,
   0,
   0,
-  0,
   13,
   3,
+  0,
   0,
   0,
   0,
@@ -42,15 +42,15 @@
    "stars": 0
   },
   {
-   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
+   "about": "Audit, fix and deploy Solidity on Base Sepolia: Slither, AI-written Foundry PoCs, and a deploy the audit gates",
    "language": "Python",
-   "name": "pivotal-social",
+   "name": "pivotal-audit",
    "stars": 0
   },
   {
-   "about": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
+   "about": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
    "language": "Python",
-   "name": "awesome-pivotal",
+   "name": "pivotal-social",
    "stars": 0
   },
   {
