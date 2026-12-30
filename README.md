@@ -6,20 +6,20 @@
 
 ### 👋 Hi, I'm 0xctx
 
-<img src="data/profile.svg" width="480" alt="4 stars across 16 repositories, and 14 days of activity">
+<img src="data/profile.svg" width="480" alt="4 stars across 15 repositories, and 14 days of activity">
 
 #### 🔨 Latest work
 
 | Repository | What it is | ⭐ |
 |---|---|---|
+| [**pivotal-brain**](https://github.com/0xctx/pivotal-brain) | Private AI second brain on GitHub: save notes from your phone as issues, and an AI agent files them in a Markdown wiki. · Python | 0 |
 | [**pivotal-youtube**](https://github.com/0xctx/pivotal-youtube) | Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions. · Python | 0 |
+| [**pivotal**](https://github.com/0xctx/pivotal) | Run AI agents, scheduled scripts and self-updating websites on free GitHub Actions. Label an issue, get a tested, … · Python | 1 |
 | [**pivotal-issue-to-pr**](https://github.com/0xctx/pivotal-issue-to-pr) | AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request. · Python | 0 |
-| [**pivotal-profile**](https://github.com/0xctx/pivotal-profile) | Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API … · Python | 0 |
-| [**pivotal-gpu**](https://github.com/0xctx/pivotal-gpu) | Run open LLMs \(GGUF, llama.cpp\) on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser. · Python | 0 |
+| [**pivotal-bluesky**](https://github.com/0xctx/pivotal-bluesky) | Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request. · Python | 0 |
 | [**pivotal-charts**](https://github.com/0xctx/pivotal-charts) | Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No … · Python | 0 |
-| [**pivotal-arcade**](https://github.com/0xctx/pivotal-arcade) | AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is … · JavaScript | 0 |
 
-**26** public events in the last 14 days: 8 pushes, 1 pull request
+**33** public events in the last 14 days: 12 pushes, 1 pull request
 
 <sub>⚡ Updated 2026-12-30 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions · [make one like this](https://github.com/0xctx/pivotal-profile)</sub>
 
