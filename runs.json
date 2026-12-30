@@ -19,5 +19,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "now-1",
+"job": "now",
+"status": "needs-setup",
+"start": "2026-12-30T07:55:53Z",
+"end": "2026-12-30T07:55:53Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": "writer",
+"review": "checker",
+"rounds": 0,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "52707068341",
+"reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]

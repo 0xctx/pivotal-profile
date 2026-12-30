@@ -5,9 +5,20 @@
   "last_status": "ok"
  },
  "now": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "agent",
+  "last_end": "2026-12-30T07:56:06Z",
+  "last_start": "2026-12-30T07:55:53Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+  "run": "52707068341",
+  "waiting": {}
  },
  "profile": {
   "defer_since": null,
