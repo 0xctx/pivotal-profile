@@ -25,13 +25,13 @@
   "defers": 0,
   "every": "6h",
   "kind": "script",
-  "last_end": "2026-12-30T16:08:12Z",
-  "last_start": "2026-12-30T16:07:51Z",
+  "last_end": "2026-12-30T22:07:16Z",
+  "last_start": "2026-12-30T22:06:52Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "52787976556",
+  "run": "52849646478",
   "waiting": {}
  }
 }
