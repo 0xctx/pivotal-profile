@@ -13,7 +13,7 @@
   0,
   0,
   0,
-  18,
+  30,
   0
  ],
  "issues": 0,
@@ -30,21 +30,15 @@
    "stars": 0
   },
   {
-   "about": "AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is \u2026",
-   "language": "JavaScript",
-   "name": "pivotal-arcade",
-   "stars": 0
-  },
-  {
    "about": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
    "language": "Python",
    "name": "pivotal-youtube",
    "stars": 0
   },
   {
-   "about": "Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP \u2026",
+   "about": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
    "language": "Python",
-   "name": "awesome-pivotal",
+   "name": "pivotal-issue-to-pr",
    "stars": 0
   },
   {
@@ -58,13 +52,19 @@
    "language": "Python",
    "name": "pivotal-charts",
    "stars": 0
+  },
+  {
+   "about": "Run open LLMs (GGUF, llama.cpp) on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser.",
+   "language": "Python",
+   "name": "pivotal-gpu",
+   "stars": 0
   }
  ],
  "login": "0xctx",
  "name": "0xctx",
  "not_mine": "",
  "pull_requests": 1,
- "pushes": 21,
+ "pushes": 29,
  "repos": 15,
  "stars": 4
 }
