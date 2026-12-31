@@ -13,15 +13,15 @@
 | Repository | What it is | ⭐ |
 |---|---|---|
 | [**pivotal-brain**](https://github.com/0xctx/pivotal-brain) | Private AI second brain on GitHub: save notes from your phone as issues, and an AI agent files them in a Markdown wiki. · Python | 0 |
+| [**pivotal-arcade**](https://github.com/0xctx/pivotal-arcade) | AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is … · JavaScript | 0 |
 | [**pivotal-youtube**](https://github.com/0xctx/pivotal-youtube) | Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions. · Python | 0 |
+| [**awesome-pivotal**](https://github.com/0xctx/awesome-pivotal) | Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP … · Python | 0 |
 | [**pivotal-bluesky**](https://github.com/0xctx/pivotal-bluesky) | Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request. · Python | 0 |
 | [**pivotal-charts**](https://github.com/0xctx/pivotal-charts) | Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No … · Python | 0 |
-| [**pivotal-profile**](https://github.com/0xctx/pivotal-profile) | Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API … · Python | 0 |
-| [**pivotal**](https://github.com/0xctx/pivotal) | Run AI agents, scheduled scripts and self-updating websites on free GitHub Actions. Label an issue, get a tested, … · Python | 1 |
 
-**39** public events in the last 14 days: 18 pushes, 1 pull request
+**43** public events in the last 14 days: 21 pushes, 1 pull request
 
-<sub>⚡ Updated 2026-12-30 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions · [make one like this](https://github.com/0xctx/pivotal-profile)</sub>
+<sub>⚡ Updated 2026-12-31 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions · [make one like this](https://github.com/0xctx/pivotal-profile)</sub>
 
 <a id="make-yours"></a>
 <details open><summary>🛠️ <b>Make a profile like this in 2 minutes</b></summary>
