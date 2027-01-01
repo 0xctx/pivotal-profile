@@ -30,9 +30,21 @@
    "stars": 0
   },
   {
+   "about": "AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is \u2026",
+   "language": "JavaScript",
+   "name": "pivotal-arcade",
+   "stars": 0
+  },
+  {
    "about": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
    "language": "Python",
    "name": "pivotal-youtube",
+   "stars": 0
+  },
+  {
+   "about": "Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP \u2026",
+   "language": "Python",
+   "name": "awesome-pivotal",
    "stars": 0
   },
   {
@@ -45,18 +57,6 @@
    "about": "Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No \u2026",
    "language": "Python",
    "name": "pivotal-charts",
-   "stars": 0
-  },
-  {
-   "about": "Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API \u2026",
-   "language": "Python",
-   "name": "pivotal-profile",
-   "stars": 0
-  },
-  {
-   "about": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
-   "language": "Python",
-   "name": "pivotal-issue-to-pr",
    "stars": 0
   }
  ],
