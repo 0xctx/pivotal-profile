@@ -13,8 +13,8 @@
   "profile": {
    "every": "6h",
    "kind": "script",
-   "last_end": "2026-12-31T18:48:18Z",
-   "last_start": "2026-12-31T18:47:57Z",
+   "last_end": "2027-01-01T00:39:29Z",
+   "last_start": "2027-01-01T00:39:12Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
@@ -168,8 +168,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2027-01-01T00:39:17Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "profile",
+   "leg": "profile-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "53063543004",
+   "start": "2027-01-01T00:39:12Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-31T18:48:18Z"
+ "updated": "2027-01-01T00:39:29Z"
 }
