@@ -1,7 +1,6 @@
 {
  "bio": "",
  "days": [
-  12,
   3,
   0,
   0,
@@ -14,6 +13,7 @@
   0,
   0,
   30,
+  0,
   0
  ],
  "issues": 0,
@@ -30,18 +30,6 @@
    "stars": 0
   },
   {
-   "about": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
-   "language": "Python",
-   "name": "pivotal-youtube",
-   "stars": 0
-  },
-  {
-   "about": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
-   "language": "Python",
-   "name": "pivotal-issue-to-pr",
-   "stars": 0
-  },
-  {
    "about": "Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request.",
    "language": "Python",
    "name": "pivotal-bluesky",
@@ -54,9 +42,21 @@
    "stars": 0
   },
   {
-   "about": "Run open LLMs (GGUF, llama.cpp) on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser.",
+   "about": "Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API \u2026",
    "language": "Python",
-   "name": "pivotal-gpu",
+   "name": "pivotal-profile",
+   "stars": 0
+  },
+  {
+   "about": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
+   "language": "Python",
+   "name": "pivotal-youtube",
+   "stars": 0
+  },
+  {
+   "about": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
+   "language": "Python",
+   "name": "pivotal-issue-to-pr",
    "stars": 0
   }
  ],

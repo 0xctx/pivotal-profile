@@ -13,15 +13,15 @@
 | Repository | What it is | ⭐ |
 |---|---|---|
 | [**pivotal-brain**](https://github.com/0xctx/pivotal-brain) | Private AI second brain on GitHub: save notes from your phone as issues, and an AI agent files them in a Markdown wiki. · Python | 0 |
-| [**pivotal-youtube**](https://github.com/0xctx/pivotal-youtube) | Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions. · Python | 0 |
-| [**pivotal-issue-to-pr**](https://github.com/0xctx/pivotal-issue-to-pr) | AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request. · Python | 0 |
 | [**pivotal-bluesky**](https://github.com/0xctx/pivotal-bluesky) | Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request. · Python | 0 |
 | [**pivotal-charts**](https://github.com/0xctx/pivotal-charts) | Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No … · Python | 0 |
-| [**pivotal-gpu**](https://github.com/0xctx/pivotal-gpu) | Run open LLMs \(GGUF, llama.cpp\) on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser. · Python | 0 |
+| [**pivotal-profile**](https://github.com/0xctx/pivotal-profile) | Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API … · Python | 0 |
+| [**pivotal-youtube**](https://github.com/0xctx/pivotal-youtube) | Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions. · Python | 0 |
+| [**pivotal-issue-to-pr**](https://github.com/0xctx/pivotal-issue-to-pr) | AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request. · Python | 0 |
 
-**55** public events in the last 14 days: 29 pushes, 1 pull request
+**43** public events in the last 14 days: 29 pushes, 1 pull request
 
-<sub>⚡ Updated 2026-12-31 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions · [make one like this](https://github.com/0xctx/pivotal-profile)</sub>
+<sub>⚡ Updated 2027-01-01 by [Pivotal](https://github.com/0xctx/pivotal), free on GitHub Actions · [make one like this](https://github.com/0xctx/pivotal-profile)</sub>
 
 <a id="make-yours"></a>
 <details open><summary>🛠️ <b>Make a profile like this in 2 minutes</b></summary>
