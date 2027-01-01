@@ -30,6 +30,12 @@
    "stars": 0
   },
   {
+   "about": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
+   "language": "Python",
+   "name": "pivotal-youtube",
+   "stars": 0
+  },
+  {
    "about": "Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request.",
    "language": "Python",
    "name": "pivotal-bluesky",
@@ -45,12 +51,6 @@
    "about": "Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API \u2026",
    "language": "Python",
    "name": "pivotal-profile",
-   "stars": 0
-  },
-  {
-   "about": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
-   "language": "Python",
-   "name": "pivotal-youtube",
    "stars": 0
   },
   {
