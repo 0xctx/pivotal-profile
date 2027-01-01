@@ -42,9 +42,9 @@
    "stars": 0
   },
   {
-   "about": "Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP \u2026",
+   "about": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
    "language": "Python",
-   "name": "awesome-pivotal",
+   "name": "pivotal-issue-to-pr",
    "stars": 0
   },
   {
