@@ -9,15 +9,15 @@
   "defers": 0,
   "every": "7d",
   "kind": "agent",
-  "last_end": "2026-12-31T10:59:15Z",
-  "last_start": "2026-12-31T10:58:58Z",
+  "last_end": "2027-01-01T17:27:41Z",
+  "last_start": "2027-01-01T17:27:25Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
   ],
   "next_try": null,
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
-  "run": "52952271262",
+  "run": "53173165212",
   "waiting": {}
  },
  "profile": {
@@ -25,13 +25,13 @@
   "defers": 0,
   "every": "6h",
   "kind": "script",
-  "last_end": "2027-01-01T08:23:45Z",
-  "last_start": "2027-01-01T08:23:21Z",
+  "last_end": "2027-01-01T17:27:41Z",
+  "last_start": "2027-01-01T17:27:25Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "53112591864",
+  "run": "53173165212",
   "waiting": {}
  }
 }
