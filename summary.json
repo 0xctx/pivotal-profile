@@ -13,11 +13,11 @@
   "profile": {
    "every": "6h",
    "kind": "script",
-   "last_end": "2027-01-02T06:22:25Z",
-   "last_start": "2027-01-02T06:22:07Z",
-   "last_status": "ok",
-   "next_try": null,
-   "reason": "",
+   "last_end": "2027-01-02T14:30:42Z",
+   "last_start": "2027-01-02T14:30:26Z",
+   "last_status": "deferred",
+   "next_try": "2027-01-02T15:00:42Z",
+   "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
    "waiting": {}
   }
  },
@@ -294,8 +294,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2027-01-02T14:30:31Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "profile",
+   "leg": "profile-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+   "review": null,
+   "rounds": null,
+   "run": "53310805609",
+   "start": "2027-01-02T14:30:26Z",
+   "status": "deferred",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2027-01-02T06:22:25Z"
+ "updated": "2027-01-02T14:30:42Z"
 }

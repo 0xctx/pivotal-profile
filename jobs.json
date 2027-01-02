@@ -21,17 +21,17 @@
   "waiting": {}
  },
  "profile": {
-  "defer_since": null,
-  "defers": 0,
+  "defer_since": "2027-01-02T14:30:42Z",
+  "defers": 1,
   "every": "6h",
   "kind": "script",
-  "last_end": "2027-01-02T06:22:25Z",
-  "last_start": "2027-01-02T06:22:07Z",
-  "last_status": "ok",
+  "last_end": "2027-01-02T14:30:42Z",
+  "last_start": "2027-01-02T14:30:26Z",
+  "last_status": "deferred",
   "missing": [],
-  "next_try": null,
-  "reason": "",
-  "run": "53259553977",
+  "next_try": "2027-01-02T15:00:42Z",
+  "reason": "Status: Downloaded newer image for python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+  "run": "53310805609",
   "waiting": {}
  }
 }
